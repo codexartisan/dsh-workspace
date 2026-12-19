@@ -49,3 +49,13 @@ C盘清理*.md
 clean_A_safe.ps1
 cscan/*.csv
 
+# This repository contains only the dsh-auto-approve plugin.
+# Other workspace projects are kept locally and are not part of this repo.
+session-rewind/
+e-mcp-test/
+tools/
+cscan/
+emcp_test_build/
+dsh-plugins/dsh-prompt-enhancer/
+dsh-plugins/dsh-screenshot/
+

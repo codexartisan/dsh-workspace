@@ -1,4 +1,0 @@
-- insert:
-    - id: session-rewind
-      name: '@local/session-rewind'
-      config: {}

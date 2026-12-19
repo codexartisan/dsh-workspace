@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Session rewind",
-    "description": "Adds a Rewind action to user messages: the conversation rewinds to before that message, the retained prefix forks into a child session marked origin \"rewind\" that takes the source's place, and the retracted prompt returns to the composer for editing. File changes are never reverted."
-  }
-}
