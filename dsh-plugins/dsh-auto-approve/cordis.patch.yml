@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-auto-approve
+      name: '@local/dsh-auto-approve'
+      config: {}

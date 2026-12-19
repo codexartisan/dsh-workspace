@@ -1,0 +1,6 @@
+[submodule "dsh-plugins/dsh-prompt-enhancer"]
+	path = dsh-plugins/dsh-prompt-enhancer
+	url = https://github.com/codexartisan/dsh-prompt-enhancer.git
+[submodule "dsh-plugins/dsh-screenshot"]
+	path = dsh-plugins/dsh-screenshot
+	url = https://github.com/codexartisan/dsh-screenshot.git

@@ -1,0 +1,24 @@
+{
+  "name": "@local/dsh-auto-approve",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Auto-approve whitelisted tool approval requests (Computer Use etc.) with logging; unmatched requests keep the manual flow",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "config.json",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

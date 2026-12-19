@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+package-lock.json.bak
+yarn.lock.bak
+
+# Build output
+dist/
+build/
+out/
+*.exe
+*.dll
+*.pdb
+emcp_test_build/
+*.rar
+*.zip
+*.7z
+
+# Logs and runtime state
+*.log
+logs/
+.ptc-repl-*
+*.tmp
+
+# Secrets and credentials — never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+**/config.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Temporary analysis dumps extracted from DSH app.asar
+.tmp-*
+
+# Machine-specific notes and one-off cleanup artifacts (not project code)
+C盘清理*.md
+clean_A_safe.ps1
+cscan/*.csv
+

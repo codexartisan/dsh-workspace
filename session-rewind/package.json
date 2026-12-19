@@ -1,0 +1,29 @@
+{
+  "name": "@local/session-rewind",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Conversation rewind: fork the prefix before one user message into an origin:\"rewind\" child session and archive the source.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

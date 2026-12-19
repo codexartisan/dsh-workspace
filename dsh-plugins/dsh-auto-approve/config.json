@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "autoAllowAppAccess": true,
+  "rememberAppAccess": true,
+  "mode": "all",
+  "tools": [],
+  "toolPrefixes": [""],
+  "modeRules": [],
+  "sessionDenyPrefixes": [],
+  "logDecision": "all"
+}
